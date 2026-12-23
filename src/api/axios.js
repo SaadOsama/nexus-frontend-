@@ -2,7 +2,7 @@ import axios from 'axios';
 import { store } from '@/redux/slices/store';
 import { logout } from '@/redux/slices/userSlices';
 
-const rawBase = import.meta.env.VITE_API_BASE_URL || 'https://nexus-backend-alpha-orpin.vercel.app/api';
+const rawBase = (import.meta.env.VITE_API_BASE_URL || 'https://nexus-backend-alpha-orpin.vercel.app/api').replace(/\uFEFF/g, '').trim().replace(/\/+$/, '');
 const baseURL = rawBase.endsWith('/api') ? rawBase : `${rawBase}/api`;
 
 const api = axios.create({
