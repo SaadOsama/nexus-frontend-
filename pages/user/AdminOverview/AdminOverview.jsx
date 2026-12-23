@@ -32,7 +32,7 @@ import { logout } from '@/redux/slices/userSlices';
 import { ActivityPanel } from './AdminConsole.jsx';
 
 const API_BASE =
-  import.meta.env?.VITE_API_BASE || 'https://nexus-backend-fbcotg.fly.dev/api';
+  import.meta.env?.VITE_API_BASE || 'https://nexus-backend-alpha-orpin.vercel.app/api';
 
 const MAX_FEATURED_PROJECTS = 6;
 

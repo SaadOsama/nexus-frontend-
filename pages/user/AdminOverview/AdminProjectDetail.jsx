@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import axios from 'axios';
 
 const API_BASE = (
-  import.meta.env.VITE_API_BASE || 'https://nexus-backend-fbcotg.fly.dev/api'
+  import.meta.env.VITE_API_BASE || 'https://nexus-backend-alpha-orpin.vercel.app/api'
 ).replace(/\/+$/, '');
 
 /* ------------------------------------------------------------------ */
