@@ -153,7 +153,7 @@ export default function HomePage() {
     const loadShowcaseProjects = async () => {
       try {
         // Backend already sorts by is_featured DESC, featured_at DESC, created_at DESC
-        const res = await axios.get('https://nexus-backend-fbcotg.fly.dev/api/projects', {
+        const res = await axios.get('https://nexus-backend-alpha-orpin.vercel.app/api/projects', {
           params: { page: 1, limit: 6 },
         });
         const rows = Array.isArray(res.data) ? res.data : res.data?.data || [];

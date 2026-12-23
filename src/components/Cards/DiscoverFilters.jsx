@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import axios from 'axios';
 import { Search, X, ChevronDown, Check } from 'lucide-react';
 
-const API_BASE_URL = 'https://nexus-backend-fbcotg.fly.dev/api';
+const API_BASE_URL = 'https://nexus-backend-alpha-orpin.vercel.app/api';
 
 export const INDUSTRIES = ['Climate & Energy', 'Health & Wellness', 'Education', 'Fintech'];
 export const STAGES = [

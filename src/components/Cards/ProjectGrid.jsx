@@ -30,7 +30,7 @@ const ProjectGrid = ({
       setIsLoading(true);
       setError(null);
       try {
-        const res = await axios.get('https://nexus-backend-fbcotg.fly.dev/api/projects', {
+        const res = await axios.get('https://nexus-backend-alpha-orpin.vercel.app/api/projects', {
           params: {
             page: currentPage,
             limit: 6,

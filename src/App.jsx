@@ -28,7 +28,7 @@ import AdminOverview from '../pages/user/AdminOverview/AdminOverview.jsx';
 import { AdminLayout, ProjectsPage, UsersPage } from '../pages/user/AdminOverview/AdminConsole.jsx';
 
 // Clean API base URL
-const API_BASE = (import.meta.env.VITE_API_BASE || 'https://nexus-backend-fbcotg.fly.dev/api').replace(/\/+$/, '');
+const API_BASE = (import.meta.env.VITE_API_BASE || 'https://nexus-backend-alpha-orpin.vercel.app/api').replace(/\/+$/, '');
 
 export default function App() {
   const dispatch = useDispatch();

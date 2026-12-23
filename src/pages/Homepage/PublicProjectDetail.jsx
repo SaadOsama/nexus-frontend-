@@ -4,7 +4,7 @@ import axios from 'axios';
 import AdminReview from '../../../pages/user/AdminOverview/AdminProjectDetail.jsx';
 
 const API_BASE = (
-  import.meta.env.VITE_API_BASE || 'https://nexus-backend-fbcotg.fly.dev/api'
+  import.meta.env.VITE_API_BASE || 'https://nexus-backend-alpha-orpin.vercel.app/api'
 ).replace(/\/+$/, '');
 
 /* ------------------------------------------------------------------ */
